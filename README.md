@@ -49,6 +49,12 @@ The application currently supports the following length measurements:
 
 ---
 
+## 📸 Screenshots
+
+| Measurement UI | Unit Selection | Result Display |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/c6b93401-720c-4146-8810-4de779fab6ba" width="220" /> | <img src="https://github.com/user-attachments/assets/6afc52a7-9a57-4882-b2a0-2f166920e19e" width="220" /> | <img src="https://github.com/user-attachments/assets/eb72d6b8-ff9f-4fe7-a940-1fdde85647b5" width="220" /> |
+
 **Developed by:** [Davlatbek]  
 **Version:** 1.0.0  
 **License:** MIT
